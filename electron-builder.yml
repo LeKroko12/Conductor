@@ -1,0 +1,13 @@
+appId: app.conductor.desktop
+productName: Conductor
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - out/**
+  - package.json
+win:
+  target: nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
